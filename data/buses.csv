@@ -1,0 +1,4 @@
+bus_id,name,voltage_kv
+B1,Substation,25
+B2,Industrial_Load,25
+B3,Residential_Load,25

@@ -1,0 +1,3 @@
+load_id,bus_id,p_kw,q_kvar
+LD1,B2,800,250
+LD2,B3,500,150

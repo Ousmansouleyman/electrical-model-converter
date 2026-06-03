@@ -1,0 +1,53 @@
+{
+  "network": {
+    "buses": [
+      {
+        "id": "B1",
+        "name": "Substation",
+        "voltage_v": 25000
+      },
+      {
+        "id": "B2",
+        "name": "Industrial_Load",
+        "voltage_v": 25000
+      },
+      {
+        "id": "B3",
+        "name": "Residential_Load",
+        "voltage_v": 25000
+      }
+    ],
+    "lines": [
+      {
+        "id": "L1",
+        "from_bus": "B1",
+        "to_bus": "B2",
+        "length_km": 5,
+        "R_total_ohm": 0.6,
+        "X_total_ohm": 1.9
+      },
+      {
+        "id": "L2",
+        "from_bus": "B2",
+        "to_bus": "B3",
+        "length_km": 3,
+        "R_total_ohm": 0.45,
+        "X_total_ohm": 1.26
+      }
+    ],
+    "loads": [
+      {
+        "id": "LD1",
+        "bus_id": "B2",
+        "P_w": 800000,
+        "Q_var": 250000
+      },
+      {
+        "id": "LD2",
+        "bus_id": "B3",
+        "P_w": 500000,
+        "Q_var": 150000
+      }
+    ]
+  }
+}
